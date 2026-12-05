@@ -3,6 +3,10 @@
 OpenTerminal: a Bloomberg-style market workspace built only on free public data.
 npm workspaces: `server/` (Express + TypeScript API, SQLite) and `web/` (Next.js 15 + React 19).
 
+## Mémoire
+
+Lis `docs/APPRIS.md` au début de la session. À la fin de chaque tâche, ajoute-y ce qui servira la prochaine fois (fait vérifié, pourquoi, quoi faire), ou corrige une entrée devenue fausse. Contrôle avant commit : `.githooks/pre-commit`, activé par le hook SessionStart (sinon `git config core.hooksPath .githooks`).
+
 ## Commands
 
 ```bash
