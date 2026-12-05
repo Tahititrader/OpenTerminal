@@ -1,6 +1,9 @@
 #!/bin/bash
 set -euo pipefail
 
+# Contrôle avant commit (.githooks/pre-commit) : actif en local comme dans le cloud.
+git -C "${CLAUDE_PROJECT_DIR:-$(pwd)}" config core.hooksPath .githooks || true
+
 # Claude Code cloud sessions only: a local checkout keeps its own node_modules.
 if [ "${CLAUDE_CODE_REMOTE:-}" != "true" ]; then
   exit 0
