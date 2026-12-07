@@ -3,6 +3,11 @@
 Lu au début de chaque session, complété à la fin de chaque tâche. Une entrée = un fait vérifié,
 pourquoi il compte, et quoi faire. Le plus récent en haut ; une entrée devenue fausse est corrigée, pas contredite.
 
+- **06/12/2026, skill `reanimate`** (`.claude/skills/reanimate/`, MIT) : clone une animation (site, vidéo, gif,
+  Lottie) et la vérifie image par image. Dans un conteneur neuf, lancer d'abord
+  `bash .claude/skills/reanimate/scripts/setup.sh` (Chromium depuis `cdn.playwright.dev`, autorisé). Preuves dans
+  `.reanimate/`, dépendances dans `scripts/node_modules/` : ignorés par git.
+
 ## Environnement
 
 - Le propriétaire n'a pas de PC : sessions Claude Code dans le cloud uniquement. Sans les hôtes de données dans
